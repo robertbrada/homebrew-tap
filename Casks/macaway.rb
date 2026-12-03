@@ -1,6 +1,6 @@
 cask "macaway" do
-  version "1.3.3"
-  sha256 "5e1dab61f684c21b2ecc88de9429e55d18bdda680bbf886f65194daad62cfc03"
+  version "1.3.4"
+  sha256 "c1a3ad2a33f2933897e7e72f37aefec2cef91f8f200f1b61e941dc34af9f10bf"
 
   url "https://github.com/robertbrada/macaway-releases/releases/download/archives/MacAway-#{version}.zip"
   name "MacAway"
