@@ -1,6 +1,7 @@
 # Homebrew tap for MacAway
 
-[MacAway](https://macaway.app) locks your Mac when your iPhone or Apple Watch moves away.
+[MacAway](https://macaway.app) locks your Mac when you walk away with your iPhone, Apple Watch,
+AirPods or AirTag.
 
 ```bash
 brew install --cask robertbrada/tap/macaway
